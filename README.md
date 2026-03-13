@@ -39,6 +39,5 @@ const mick = {
 I'm available for freelance projects and full-time remote opportunities.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-mick.dev-black?style=flat-square)](https://mick.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://linkedin.com/in/mucahit-tiglioglu)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://linkedin.com/in/mick-tgl)
 [![Email](https://img.shields.io/badge/Email-Contact-red?style=flat-square)](mailto:devslot.cy@gmail.com)
-
